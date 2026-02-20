@@ -1,5 +1,3 @@
-import { useEffect, useState } from 'react'
-import axios from 'axios'
 import useTodo from './hooks/todoHook'
 
 function App() {
